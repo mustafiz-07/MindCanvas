@@ -35,6 +35,24 @@ class Post {
 
         return $stmt->execute();
     }
-  
+    
+    public function update($id, $data) {
+        $query = "UPDATE " . $this->table . " 
+                  SET title = ?, slug = ?, content = ?, excerpt = ?, status = ?, featured_image = ?
+                  WHERE id = ?";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bind_param("ssssssi",
+            $data['title'],
+            $data['slug'],
+            $data['content'],
+            $data['excerpt'],
+            $data['status'],
+            $data['featured_image'],
+            $id
+        );
+
+        return $stmt->execute();
+    }
 
 }
