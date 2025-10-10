@@ -54,5 +54,24 @@ class Post {
 
         return $stmt->execute();
     }
+    public function delete($id) {
+        $query = "DELETE FROM " . $this->table . " WHERE id = ?";
+        $stmt = $this->conn->prepare($query);
+        $stmt->bind_param("i", $id);
+        return $stmt->execute();
+    }
+
+    public function getAll($limit = 10, $offset = 0) {
+        $query = "SELECT p.*, u.username as author_name 
+                  FROM " . $this->table . " p
+                  LEFT JOIN users u ON p.author_id = u.id
+                  ORDER BY created_at DESC
+                  LIMIT ? OFFSET ?";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bind_param("ii", $limit, $offset);
+        $stmt->execute();
+        return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+    }
 
 }
