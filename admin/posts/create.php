@@ -84,9 +84,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <h1>Create New Post</h1>
                 <p>Share your thoughts with the world</p>
                 <div style="margin-top: 10px; font-size: 0.85em;">
-                    <a href="#form-content" style="color: #2563eb; text-decoration: none; margin-right: 15px;">📝 Jump to Content</a>
-                    <a href="#form-image" style="color: #2563eb; text-decoration: none; margin-right: 15px;">🖼️ Jump to Image</a>
-                    <a href="#form-submit" style="color: #2563eb; text-decoration: none;">✅ Jump to Submit</a>
+                       <a href="#form-content" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-file-alt"></i> Jump to Content</a>
+                    <a href="#form-image" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-image"></i> Jump to Image</a>
+                    <a href="#form-submit" style="color: #2563eb; text-decoration: none;"><i class="fas fa-check"></i> Jump to Submit</a>
                 </div>
             </div>
             

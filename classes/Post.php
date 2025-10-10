@@ -73,18 +73,18 @@ class Post {
         $stmt->execute();
         return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     }
-
-    public function getById($id) {
+    public function getPublished($limit = 10) {
         $query = "SELECT p.*, u.username as author_name 
                   FROM " . $this->table . " p
                   LEFT JOIN users u ON p.author_id = u.id
-                  WHERE p.id = ?
-                  LIMIT 1";
+                  WHERE p.status = 'published'
+                  ORDER BY created_at DESC
+                  LIMIT ?";
         
         $stmt = $this->conn->prepare($query);
-        $stmt->bind_param("i", $id);
+        $stmt->bind_param("i", $limit);
         $stmt->execute();
-        return $stmt->get_result()->fetch_assoc();
+        return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     }
 
 }
