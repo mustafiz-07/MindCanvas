@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     <link rel="stylesheet" href="../../assets/css/admin.css">
 </head>
 <body>
-    <?php include '../includes/header.php'; ?>
+   
     <div class="admin-content">
         <h1>Edit Post</h1>
         <form method="POST" enctype="multipart/form-data">
