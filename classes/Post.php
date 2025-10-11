@@ -100,5 +100,17 @@ class Post {
         $stmt->execute();
         return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     }
+    public function getById($id) {
+        $query = "SELECT p.*, u.username as author_name 
+                  FROM " . $this->table . " p
+                  LEFT JOIN users u ON p.author_id = u.id
+                  WHERE p.id = ?
+                  LIMIT 1";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bind_param("i", $id);
+        $stmt->execute();
+        return $stmt->get_result()->fetch_assoc();
+    }
 
 }
