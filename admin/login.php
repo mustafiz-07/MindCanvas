@@ -70,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
           </button>
 
           <div class="login-footer">
-            <a href="../public/index.php">← Back to Blog</a>
+            <a href="/MindCanvas/">← Back to Blog</a>
           </div>
         </form>
       </div>

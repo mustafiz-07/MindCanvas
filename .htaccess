@@ -1,0 +1,27 @@
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Set the base directory
+RewriteBase /MindCanvas/
+
+# Redirect root to public/index.php
+RewriteRule ^$ public/index.php [L]
+
+# Allow direct access to admin files
+RewriteCond %{REQUEST_URI} ^/MindCanvas/admin/
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Allow direct access to assets and existing files
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Redirect search to public/search.php
+RewriteRule ^search$ public/search.php [L]
+
+# Redirect post requests to public/post.php
+RewriteRule ^post$ public/post.php [L,QSA]
+
+# Redirect all other requests to public/index.php
+RewriteRule ^(.*)$ public/index.php?url= [L,QSA]
