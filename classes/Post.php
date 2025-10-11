@@ -86,5 +86,19 @@ class Post {
         $stmt->execute();
         return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
     }
+    public function search($keyword) {
+        $keyword = "%{$keyword}%";
+        $query = "SELECT p.*, u.username as author_name 
+                  FROM " . $this->table . " p
+                  LEFT JOIN users u ON p.author_id = u.id
+                  WHERE p.status = 'published'
+                  AND (p.title LIKE ? OR p.content LIKE ?)
+                  ORDER BY created_at DESC";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bind_param("ss", $keyword, $keyword);
+        $stmt->execute();
+        return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+    }
 
 }
