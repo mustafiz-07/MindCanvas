@@ -83,10 +83,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <i class="fas fa-pen-fancy"></i>
                 <h1>Create New Post</h1>
                 <p>Share your thoughts with the world</p>
-                <div style="margin-top: 10px; font-size: 0.85em;">
-                       <a href="#form-content" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-file-alt"></i> Jump to Content</a>
-                    <a href="#form-image" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-image"></i> Jump to Image</a>
-                    <a href="#form-submit" style="color: #2563eb; text-decoration: none;"><i class="fas fa-check"></i> Jump to Submit</a>
+                <div style="margin-top: 10px; font-size: 0.85em; display: flex; justify-content: center; align-items: center;">
+                       <a href="#form-content" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-file-alt" style="font-size: 1em;"></i> Jump to Content</a>
+                    <a href="#form-image" style="color: #2563eb; text-decoration: none; margin-right: 15px;"><i class="fas fa-image" style="font-size: 1em;"></i> Jump to Image</a>
+                    <a href="#form-submit" style="color: #2563eb; text-decoration: none;"><i class="fas fa-check" style="font-size: 1em;"></i> Jump to Submit</a>
                 </div>
             </div>
             

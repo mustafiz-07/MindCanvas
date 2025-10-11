@@ -28,7 +28,7 @@ class Session {
 
     public static function requireLogin() {
         if (!self::isLoggedIn()) {
-            header('Location: /mindcanvas-blog/admin/login.php');
+            header('Location: /MindCanvas/admin/login.php');
             exit();
         }
     }

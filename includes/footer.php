@@ -8,9 +8,9 @@
                 <div class="footer-section">
                     <h3>Quick Links</h3>
                     <ul>
-                        <li><a href="/mindcanvas-blog/public/index.php">Home</a></li>
-                        <li><a href="/mindcanvas-blog/public/search.php">Search</a></li>
-                        <li><a href="/mindcanvas-blog/admin/login.php">Admin</a></li>
+                        <li><a href="/MindCanvas/">Home</a></li>
+                        <li><a href="/MindCanvas/search">Search</a></li>
+                        <li><a href="/MindCanvas/admin/login.php">Admin</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
@@ -21,6 +21,6 @@
             </div>
         </div>
     </footer>
-    <script src="/mindcanvas-blog/assets/js/script.js"></script>
+    <script src="/MindCanvas/assets/js/script.js"></script>
 </body>
 </html>
