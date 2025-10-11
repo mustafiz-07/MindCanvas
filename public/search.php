@@ -36,7 +36,7 @@ if ($keyword) {
                                 <?php if ($p['featured_image']): ?>
                                     <img src="<?php echo htmlspecialchars($p['featured_image']); ?>" alt="<?php echo htmlspecialchars($p['title']); ?>">
                                 <?php endif; ?>
-                                <h2><a href="post.php?id=<?php echo $p['id']; ?>"><?php echo htmlspecialchars($p['title']); ?></a></h2>
+                                <h2><a href="/MindCanvas/public/post.php?id=<?php echo $p['id']; ?>"><?php echo htmlspecialchars($p['title']); ?></a></h2>
                                 <p><?php echo htmlspecialchars($p['excerpt']); ?></p>
                                 <small>By <?php echo htmlspecialchars($p['author_name']); ?> on <?php echo date('M d, Y', strtotime($p['created_at'])); ?></small>
                             </article>
