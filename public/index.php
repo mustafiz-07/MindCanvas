@@ -35,13 +35,13 @@ if ($isAdmin) {
                 <article class="post-card" style="<?php echo $p['status'] == 'draft' ? 'border: 2px solid #ffc107; position: relative;' : ''; ?>">
                     <?php if ($isAdmin && $p['status'] == 'draft'): ?>
                         <div style="position: absolute; top: 10px; right: 10px; background-color: #ffc107; color: #333; padding: 4px 10px; border-radius: 15px; font-size: 0.75em; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
-                            📝 DRAFT
+                             DRAFT
                         </div>
                     <?php endif; ?>
                     <?php if ($p['featured_image']): ?>
                         <img src="<?php echo $p['featured_image']; ?>" alt="<?php echo $p['title']; ?>">
                     <?php endif; ?>
-                    <h2><a href="post.php?id=<?php echo $p['id']; ?>"><?php echo $p['title']; ?></a></h2>
+                    <h2><a href="/MindCanvas/public/post.php?id=<?php echo $p['id']; ?>"><?php echo $p['title']; ?></a></h2>
                     <p><?php echo $p['excerpt']; ?></p>
                     <small>By <?php echo $p['author_name']; ?> on <?php echo date('M d, Y', strtotime($p['created_at'])); ?></small>
                 </article>
