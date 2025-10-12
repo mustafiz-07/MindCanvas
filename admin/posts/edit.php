@@ -1,7 +1,5 @@
 <?php
-require_once '../auth_guard.php';
 require_once '../../classes/Post.php';
-
 
 $post = new Post();
 $id = $_GET['id'] ?? 0;
@@ -81,8 +79,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <head>
     <title>Edit Post - MindCanvas Admin</title>
     <link rel="stylesheet" href="../../assets/css/admin.css">
+    <link rel='stylesheet' href="../../assets/css/login.css">
 </head>
-<body>
+<body >
    
     <div class="admin-content">
         <h1>Edit Post</h1>

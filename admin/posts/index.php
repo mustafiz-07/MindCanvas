@@ -4,7 +4,8 @@ require_once '../../classes/Post.php';
 
 $post = new Post();
 $posts = $post->getAll(50);
-
+$page_title = 'Manage Posts';
+require_once '../includes/header.php';
 
 $success = isset($_GET['success']) ? $_GET['success'] : null;
 ?>

@@ -4,6 +4,7 @@ require_once '../classes/Post.php';
 
 $post = new Post();
 $posts = $post->getAll(20);
+
 ?>
 <!DOCTYPE html>
 <html>
@@ -12,6 +13,7 @@ $posts = $post->getAll(20);
     <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
 <body>
+    <?php include 'includes/header.php'; ?>
    
     <div class="dashboard">
         <h1>Welcome, <?php echo Session::get('username'); ?></h1>

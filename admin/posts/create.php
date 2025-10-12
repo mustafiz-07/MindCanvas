@@ -1,8 +1,5 @@
 <?php
-require_once '../auth_guard.php';
 require_once '../../classes/Post.php';
-
-
 
 function uploadImage($file) {
     $target_dir = __DIR__ . "/../../assets/images/uploads/";
@@ -65,18 +62,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         exit();
     }
 }
+
+
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create Post - MindCanvas Admin</title>
-    <link rel="stylesheet" href="../../assets/css/login.css">
-    <link rel="stylesheet" href="../../assets/css/admin.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
-<body class="create-page" id="top">
+<link rel="stylesheet" href="../../assets/css/login.css">
+<link rel="stylesheet" href="../../assets/css/admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<div id="top"></div>
     <div class="create-post-container">
         <div class="create-post-box">
             <div class="create-post-header">
@@ -148,6 +140,3 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </a>
     
     <script src="../../assets/js/script.js"></script>
-</body>
-</html>
-
